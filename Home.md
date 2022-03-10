@@ -45,7 +45,9 @@ page_좋아하는것
 * 나니아 연대기(https://book.naver.com/bookdb/book_detail.naver?bid=8339910) 
 * 천로역정
 * 거룩한 전쟁
-* 하얀 늑대들
+* [하얀 늑대들](https://namu.wiki/w/%ED%95%98%EC%96%80%20%EB%8A%91%EB%8C%80%EB%93%A4)
+* [위키피디아 정보](https://ko.wikipedia.org/wiki/%EC%A0%95%EB%B3%B4)
+* [SW 교육 포탈 EBS 이솦](https://www.ebssw.kr/
 * 미움받을 용기 1,2 
 * 달러구트 꿈 백화점 1,2 
 * 마시멜로 이야기 
